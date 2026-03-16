@@ -1,0 +1,89 @@
+:root {
+  /* Core Palette */
+  --color-warm-beige: #F5F5DC;
+  --color-light-blue: #ADD8E6;
+  --color-sage-green: #9DC183;
+  --color-off-white: #FAF9F6;
+  --color-text-dark: #2C3E50;
+  --color-text-muted: #7F8C8D;
+  --color-accent-gold: #D4AF37;
+
+  /* Backgrounds */
+  --bg-primary: var(--color-warm-beige);
+  --bg-secondary: #FFFFFF;
+  --bg-glass: rgba(255, 255, 255, 0.6);
+
+  /* Shadows and Borders */
+  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 15px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.12);
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-full: 9999px;
+
+  /* Font variables (set by Next.js layout) */
+  --font-base: var(--font-outfit), system-ui, sans-serif;
+}
+
+/* Base Resets */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: var(--bg-primary);
+  color: var(--color-text-dark);
+  font-family: var(--font-base);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: var(--shadow-md);
+  border-radius: var(--border-radius-md);
+}
+
+.title-xl {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-dark);
+}
+
+.title-md {
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+  font-weight: 600;
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}

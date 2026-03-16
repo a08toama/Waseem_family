@@ -1,0 +1,89 @@
+.editorContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  width: 100%;
+}
+
+.section {
+  background: white;
+  border-radius: var(--border-radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.textarea {
+  width: 100%;
+  min-height: 200px;
+  padding: 1.5rem;
+  font-family: var(--font-outfit);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  border: 2px solid var(--theme-color, #eaeaea);
+  border-radius: var(--border-radius-md);
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background-color: #fafafa;
+}
+
+.textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+  background-color: #fff;
+}
+
+.uploadArea {
+  margin-bottom: 2rem;
+}
+
+.fileInput {
+  display: none;
+}
+
+.uploadBtn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background-color: var(--theme-color, var(--color-primary));
+  color: white;
+  font-weight: 600;
+  border-radius: var(--border-radius-full);
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.uploadBtn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.imageCard {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  background-color: #f5f5f5;
+}
+
+.uploadedImage {
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 1.5rem;
+  }
+
+  .imageGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+}
